@@ -1,0 +1,301 @@
+Booking_ID,Region,State,Month,Purpose_of_Visit,Age_Group,Number_of_Travelers,Stay_Duration_Days,Revenue_INR_Thousands,Satisfaction_Score
+BK-2023-001,South,Karnataka,Apr,Adventure & Wildlife,36-50,3,4,44.4,5
+BK-2023-002,North,Uttarakhand,Sep,Spiritual & Pilgrimage,18-25,6,4,153.9,3
+BK-2023-003,East,West Bengal,May,Business & MICE,26-35,1,4,19.6,2
+BK-2023-004,East,West Bengal,Mar,Leisure & Sightseeing,50+,2,3,39.1,4
+BK-2023-005,West,Maharashtra,Jul,Leisure & Sightseeing,50+,3,4,51.7,3
+BK-2023-006,East,West Bengal,Jul,Business & MICE,36-50,2,4,38.9,3
+BK-2023-007,North,Uttarakhand,Feb,Leisure & Sightseeing,26-35,3,1,20.2,4
+BK-2023-008,South,Andhra Pradesh,Jul,Business & MICE,50+,4,3,73.4,4
+BK-2023-009,South,Andhra Pradesh,Nov,Adventure & Wildlife,26-35,2,3,21.3,4
+BK-2023-010,North,Rajasthan,Sep,Leisure & Sightseeing,36-50,4,3,72.6,5
+BK-2023-011,South,Kerala,Nov,Leisure & Sightseeing,18-25,5,3,55.8,4
+BK-2023-012,South,Andhra Pradesh,May,Spiritual & Pilgrimage,26-35,5,5,128.8,3
+BK-2023-013,East,Assam,Mar,Spiritual & Pilgrimage,26-35,4,7,139.9,1
+BK-2023-014,East,Odisha,Mar,Leisure & Sightseeing,26-35,2,2,21.1,5
+BK-2023-015,South,Karnataka,Jul,Leisure & Sightseeing,36-50,2,4,32.5,5
+BK-2023-016,East,Odisha,Oct,Leisure & Sightseeing,26-35,2,2,19.8,5
+BK-2023-017,West,Goa,Jul,Adventure & Wildlife,26-35,1,5,31.8,5
+BK-2023-018,South,Karnataka,Jun,Business & MICE,26-35,2,2,15.7,4
+BK-2023-019,West,Gujarat,Jun,Leisure & Sightseeing,26-35,2,3,26.2,4
+BK-2023-020,North,Himachal Pradesh,Jan,Leisure & Sightseeing,50+,2,4,55.3,4
+BK-2023-021,South,Karnataka,May,Leisure & Sightseeing,26-35,3,1,16.3,4
+BK-2023-022,South,Karnataka,Dec,Leisure & Sightseeing,26-35,4,6,123.5,5
+BK-2023-023,South,Tamil Nadu,Dec,Spiritual & Pilgrimage,36-50,2,6,78.1,4
+BK-2023-024,North,Uttarakhand,Mar,Spiritual & Pilgrimage,36-50,2,4,30.7,5
+BK-2023-025,South,Andhra Pradesh,Jul,Adventure & Wildlife,18-25,2,4,46.5,5
+BK-2023-026,West,Maharashtra,Apr,Business & MICE,26-35,1,5,33.2,5
+BK-2023-027,West,Gujarat,Jul,Leisure & Sightseeing,26-35,4,4,60.7,3
+BK-2023-028,South,Tamil Nadu,Sep,Business & MICE,18-25,1,5,29.1,1
+BK-2023-029,East,Assam,Feb,Leisure & Sightseeing,26-35,6,1,28.7,4
+BK-2023-030,North,Himachal Pradesh,Jan,Leisure & Sightseeing,26-35,2,4,45.8,3
+BK-2023-031,East,Assam,Jun,Adventure & Wildlife,26-35,5,1,28.8,4
+BK-2023-032,North,Rajasthan,May,Leisure & Sightseeing,26-35,3,3,55.7,2
+BK-2023-033,East,West Bengal,May,Adventure & Wildlife,36-50,6,5,165.1,5
+BK-2023-034,North,Uttarakhand,May,Leisure & Sightseeing,26-35,2,2,19.2,4
+BK-2023-035,South,Tamil Nadu,Nov,Adventure & Wildlife,18-25,2,3,26.3,3
+BK-2023-036,West,Goa,Jan,Spiritual & Pilgrimage,18-25,4,7,152.2,3
+BK-2023-037,West,Goa,Mar,Leisure & Sightseeing,26-35,1,4,26.4,1
+BK-2023-038,North,Jammu & Kashmir,Feb,Leisure & Sightseeing,36-50,2,5,40.4,5
+BK-2023-039,South,Tamil Nadu,Nov,Adventure & Wildlife,26-35,1,4,18.6,5
+BK-2023-040,East,West Bengal,May,Leisure & Sightseeing,36-50,2,2,19.8,4
+BK-2023-041,South,Andhra Pradesh,Apr,Leisure & Sightseeing,50+,4,4,80.3,4
+BK-2023-042,West,Goa,May,Leisure & Sightseeing,18-25,2,4,47.3,2
+BK-2023-043,West,Goa,Jan,Leisure & Sightseeing,26-35,1,5,29.0,4
+BK-2023-044,East,Odisha,Jul,Leisure & Sightseeing,26-35,2,6,47.0,4
+BK-2023-045,East,West Bengal,May,Leisure & Sightseeing,26-35,6,5,141.4,4
+BK-2023-046,South,Kerala,Jul,Leisure & Sightseeing,50+,5,6,132.4,1
+BK-2023-047,North,Himachal Pradesh,Nov,Business & MICE,26-35,3,5,102.1,5
+BK-2023-048,West,Gujarat,Apr,Business & MICE,26-35,3,3,45.9,4
+BK-2023-049,South,Kerala,Mar,Spiritual & Pilgrimage,36-50,2,4,38.6,2
+BK-2023-050,North,Jammu & Kashmir,Mar,Leisure & Sightseeing,36-50,2,4,47.1,4
+BK-2023-051,North,Himachal Pradesh,Oct,Leisure & Sightseeing,36-50,2,5,54.2,4
+BK-2023-052,South,Andhra Pradesh,Mar,Adventure & Wildlife,26-35,2,4,49.7,4
+BK-2023-053,East,Assam,May,Leisure & Sightseeing,36-50,4,2,43.0,4
+BK-2023-054,West,Maharashtra,Jun,Leisure & Sightseeing,18-25,1,2,13.7,5
+BK-2023-055,West,Maharashtra,Jul,Adventure & Wildlife,36-50,2,3,22.9,4
+BK-2023-056,North,Uttarakhand,Dec,Leisure & Sightseeing,50+,4,4,62.4,5
+BK-2023-057,West,Goa,Jul,Adventure & Wildlife,18-25,4,7,192.9,4
+BK-2023-058,West,Goa,Jan,Leisure & Sightseeing,18-25,4,5,75.1,5
+BK-2023-059,West,Goa,Feb,Leisure & Sightseeing,18-25,6,3,114.2,5
+BK-2023-060,West,Maharashtra,Apr,Leisure & Sightseeing,36-50,2,2,19.3,4
+BK-2023-061,West,Goa,Nov,Leisure & Sightseeing,26-35,2,7,85.3,5
+BK-2023-062,West,Maharashtra,Jul,Spiritual & Pilgrimage,26-35,6,2,57.7,3
+BK-2023-063,South,Andhra Pradesh,Jan,Leisure & Sightseeing,50+,1,4,27.9,2
+BK-2023-064,North,Himachal Pradesh,Mar,Adventure & Wildlife,26-35,3,5,89.0,4
+BK-2023-065,South,Kerala,Jun,Business & MICE,50+,1,5,28.4,3
+BK-2023-066,East,West Bengal,Apr,Leisure & Sightseeing,26-35,3,5,56.6,5
+BK-2023-067,West,Gujarat,Jun,Leisure & Sightseeing,26-35,2,1,7.9,2
+BK-2023-068,South,Tamil Nadu,Feb,Leisure & Sightseeing,26-35,5,5,94.7,5
+BK-2023-069,West,Gujarat,May,Leisure & Sightseeing,26-35,4,1,27.6,5
+BK-2023-070,East,Odisha,Jan,Leisure & Sightseeing,26-35,2,5,37.0,5
+BK-2023-071,North,Rajasthan,May,Adventure & Wildlife,50+,3,3,45.7,3
+BK-2023-072,North,Himachal Pradesh,Apr,Leisure & Sightseeing,36-50,3,5,71.3,3
+BK-2023-073,West,Goa,Nov,Business & MICE,36-50,2,5,54.6,5
+BK-2023-074,West,Maharashtra,Jan,Leisure & Sightseeing,18-25,4,5,113.4,4
+BK-2023-075,North,Himachal Pradesh,Jul,Leisure & Sightseeing,18-25,2,2,20.1,5
+BK-2023-076,North,Uttarakhand,Oct,Business & MICE,36-50,2,6,68.1,5
+BK-2023-077,South,Kerala,Apr,Leisure & Sightseeing,36-50,4,3,50.8,4
+BK-2023-078,West,Gujarat,Mar,Business & MICE,26-35,3,4,58.8,4
+BK-2023-079,North,Uttarakhand,Sep,Spiritual & Pilgrimage,26-35,5,5,140.2,3
+BK-2023-080,South,Kerala,May,Leisure & Sightseeing,26-35,1,5,27.1,4
+BK-2023-081,East,West Bengal,Nov,Adventure & Wildlife,18-25,2,3,31.1,4
+BK-2023-082,South,Andhra Pradesh,Dec,Adventure & Wildlife,18-25,2,4,50.6,4
+BK-2023-083,East,Odisha,Apr,Leisure & Sightseeing,26-35,2,1,10.2,4
+BK-2023-084,East,Assam,Dec,Leisure & Sightseeing,36-50,5,5,132.3,4
+BK-2023-085,East,Odisha,Feb,Leisure & Sightseeing,26-35,2,2,14.3,4
+BK-2023-086,South,Karnataka,Jun,Leisure & Sightseeing,18-25,5,2,55.8,4
+BK-2023-087,North,Himachal Pradesh,Oct,Leisure & Sightseeing,18-25,2,6,60.1,3
+BK-2023-088,West,Maharashtra,May,Leisure & Sightseeing,26-35,3,5,71.2,5
+BK-2023-089,South,Kerala,Oct,Leisure & Sightseeing,18-25,2,4,33.2,3
+BK-2023-090,South,Andhra Pradesh,Jul,Spiritual & Pilgrimage,18-25,1,3,17.8,5
+BK-2023-091,South,Tamil Nadu,Feb,Business & MICE,50+,1,4,24.1,5
+BK-2023-092,North,Jammu & Kashmir,Dec,Business & MICE,26-35,4,6,99.7,4
+BK-2023-093,North,Himachal Pradesh,Apr,Business & MICE,26-35,1,2,11.1,3
+BK-2023-094,North,Uttarakhand,Dec,Business & MICE,26-35,2,5,54.2,4
+BK-2023-095,North,Jammu & Kashmir,Sep,Spiritual & Pilgrimage,26-35,3,6,92.7,4
+BK-2023-096,East,Assam,Jan,Adventure & Wildlife,36-50,2,5,67.7,5
+BK-2023-097,North,Jammu & Kashmir,Mar,Leisure & Sightseeing,36-50,3,5,94.3,3
+BK-2023-098,East,Assam,Mar,Leisure & Sightseeing,36-50,3,3,48.0,4
+BK-2023-099,East,Odisha,Nov,Leisure & Sightseeing,36-50,2,2,18.2,4
+BK-2023-100,North,Rajasthan,Oct,Leisure & Sightseeing,26-35,2,1,7.5,3
+BK-2023-101,South,Karnataka,Mar,Leisure & Sightseeing,26-35,4,3,78.9,4
+BK-2023-102,East,Assam,Jul,Business & MICE,50+,4,4,95.6,5
+BK-2023-103,North,Rajasthan,Apr,Business & MICE,36-50,5,5,97.2,5
+BK-2023-104,South,Andhra Pradesh,Apr,Leisure & Sightseeing,36-50,1,3,12.9,4
+BK-2023-105,North,Jammu & Kashmir,Dec,Business & MICE,36-50,2,4,33.1,5
+BK-2023-106,South,Tamil Nadu,Jun,Leisure & Sightseeing,26-35,5,3,60.6,4
+BK-2023-107,East,Assam,Feb,Business & MICE,18-25,5,3,89.1,5
+BK-2023-108,South,Andhra Pradesh,Nov,Spiritual & Pilgrimage,26-35,1,5,18.9,3
+BK-2023-109,West,Maharashtra,Jun,Adventure & Wildlife,18-25,2,4,51.4,4
+BK-2023-110,South,Tamil Nadu,Jul,Leisure & Sightseeing,26-35,2,3,36.6,3
+BK-2023-111,West,Maharashtra,May,Business & MICE,18-25,2,2,26.9,4
+BK-2023-112,West,Gujarat,Dec,Leisure & Sightseeing,18-25,2,1,9.9,5
+BK-2023-113,North,Rajasthan,Dec,Business & MICE,18-25,3,4,45.6,5
+BK-2023-114,North,Rajasthan,Jul,Business & MICE,18-25,4,3,50.8,5
+BK-2023-115,East,Assam,Jan,Leisure & Sightseeing,26-35,3,5,75.6,4
+BK-2023-116,South,Tamil Nadu,Mar,Leisure & Sightseeing,18-25,5,1,34.1,4
+BK-2023-117,West,Goa,Mar,Business & MICE,26-35,1,6,34.8,1
+BK-2023-118,South,Karnataka,Mar,Leisure & Sightseeing,36-50,1,3,11.6,5
+BK-2023-119,North,Himachal Pradesh,Mar,Spiritual & Pilgrimage,26-35,1,5,32.5,5
+BK-2023-120,North,Uttarakhand,Apr,Spiritual & Pilgrimage,26-35,2,3,39.8,1
+BK-2023-121,South,Karnataka,Jan,Leisure & Sightseeing,18-25,2,2,26.5,5
+BK-2023-122,North,Uttarakhand,Dec,Leisure & Sightseeing,26-35,3,6,79.9,4
+BK-2023-123,South,Tamil Nadu,Oct,Leisure & Sightseeing,26-35,5,3,98.1,4
+BK-2023-124,East,Assam,Jul,Spiritual & Pilgrimage,26-35,1,3,13.3,4
+BK-2023-125,East,Odisha,Oct,Leisure & Sightseeing,18-25,4,3,49.2,3
+BK-2023-126,West,Gujarat,Jun,Adventure & Wildlife,18-25,3,3,40.1,4
+BK-2023-127,West,Maharashtra,Jun,Spiritual & Pilgrimage,26-35,1,4,22.4,4
+BK-2023-128,South,Karnataka,Nov,Adventure & Wildlife,26-35,2,5,53.2,2
+BK-2023-129,East,West Bengal,Jun,Spiritual & Pilgrimage,18-25,3,3,40.6,4
+BK-2023-130,North,Rajasthan,Dec,Leisure & Sightseeing,26-35,2,2,23.3,5
+BK-2023-131,South,Kerala,Sep,Leisure & Sightseeing,18-25,2,4,41.9,4
+BK-2023-132,North,Jammu & Kashmir,Oct,Spiritual & Pilgrimage,18-25,1,5,30.2,4
+BK-2023-133,West,Gujarat,Sep,Leisure & Sightseeing,26-35,4,4,71.2,4
+BK-2023-134,North,Himachal Pradesh,May,Leisure & Sightseeing,50+,1,5,34.1,4
+BK-2023-135,East,West Bengal,Sep,Spiritual & Pilgrimage,26-35,4,5,138.6,5
+BK-2023-136,East,West Bengal,Dec,Adventure & Wildlife,50+,1,6,35.8,5
+BK-2023-137,South,Karnataka,Nov,Business & MICE,50+,1,3,20.2,5
+BK-2023-138,South,Karnataka,Feb,Spiritual & Pilgrimage,18-25,2,5,53.3,4
+BK-2023-139,East,Assam,Sep,Leisure & Sightseeing,18-25,1,2,12.1,2
+BK-2023-140,South,Andhra Pradesh,Jan,Business & MICE,36-50,4,6,127.7,4
+BK-2023-141,East,West Bengal,Feb,Leisure & Sightseeing,36-50,1,4,27.1,5
+BK-2023-142,South,Karnataka,Apr,Leisure & Sightseeing,18-25,1,5,25.9,4
+BK-2023-143,East,West Bengal,Oct,Spiritual & Pilgrimage,26-35,2,3,23.3,4
+BK-2023-144,East,Assam,Feb,Leisure & Sightseeing,26-35,1,4,14.3,5
+BK-2023-145,West,Maharashtra,Jan,Leisure & Sightseeing,18-25,6,3,100.1,5
+BK-2023-146,East,Assam,Sep,Leisure & Sightseeing,26-35,2,4,55.8,3
+BK-2023-147,North,Uttarakhand,Jun,Business & MICE,26-35,2,3,24.9,5
+BK-2023-148,South,Tamil Nadu,May,Leisure & Sightseeing,50+,5,3,101.2,5
+BK-2023-149,East,Odisha,Dec,Leisure & Sightseeing,36-50,3,3,38.6,3
+BK-2023-150,West,Maharashtra,Oct,Adventure & Wildlife,36-50,2,4,39.0,3
+BK-2023-151,East,Odisha,Oct,Leisure & Sightseeing,36-50,1,4,24.3,3
+BK-2023-152,East,West Bengal,Jun,Leisure & Sightseeing,36-50,2,4,30.3,3
+BK-2023-153,East,Odisha,May,Adventure & Wildlife,18-25,5,4,110.0,4
+BK-2023-154,South,Andhra Pradesh,Dec,Adventure & Wildlife,36-50,2,4,52.3,3
+BK-2023-155,West,Gujarat,Dec,Leisure & Sightseeing,26-35,2,2,26.3,5
+BK-2023-156,West,Maharashtra,Mar,Adventure & Wildlife,18-25,4,5,86.0,5
+BK-2023-157,North,Jammu & Kashmir,Apr,Business & MICE,36-50,2,6,46.9,4
+BK-2023-158,South,Andhra Pradesh,Mar,Leisure & Sightseeing,26-35,1,2,10.0,5
+BK-2023-159,East,West Bengal,May,Leisure & Sightseeing,50+,3,4,71.7,2
+BK-2023-160,West,Goa,Jun,Leisure & Sightseeing,26-35,1,5,32.8,5
+BK-2023-161,East,Odisha,Apr,Business & MICE,26-35,2,4,35.1,1
+BK-2023-162,North,Jammu & Kashmir,Feb,Adventure & Wildlife,26-35,2,4,32.6,5
+BK-2023-163,East,Odisha,Dec,Leisure & Sightseeing,18-25,3,1,20.5,3
+BK-2023-164,East,West Bengal,May,Adventure & Wildlife,36-50,6,5,184.8,4
+BK-2023-165,West,Gujarat,Jan,Leisure & Sightseeing,36-50,4,3,72.0,4
+BK-2023-166,East,West Bengal,Dec,Adventure & Wildlife,18-25,5,4,124.4,5
+BK-2023-167,East,Assam,Feb,Spiritual & Pilgrimage,26-35,1,4,20.7,3
+BK-2023-168,North,Rajasthan,Apr,Leisure & Sightseeing,26-35,2,5,37.2,4
+BK-2023-169,South,Kerala,Feb,Spiritual & Pilgrimage,26-35,2,4,44.8,3
+BK-2023-170,East,Odisha,Oct,Adventure & Wildlife,36-50,1,1,5.2,3
+BK-2023-171,North,Rajasthan,Oct,Business & MICE,18-25,2,3,37.3,5
+BK-2023-172,North,Rajasthan,Feb,Business & MICE,36-50,1,3,19.2,4
+BK-2023-173,South,Karnataka,Feb,Adventure & Wildlife,26-35,3,4,47.2,5
+BK-2023-174,West,Maharashtra,Jun,Business & MICE,26-35,2,4,54.2,5
+BK-2023-175,East,West Bengal,Apr,Leisure & Sightseeing,36-50,1,4,25.4,4
+BK-2023-176,North,Himachal Pradesh,Oct,Leisure & Sightseeing,26-35,4,5,111.5,4
+BK-2023-177,West,Maharashtra,Mar,Leisure & Sightseeing,50+,2,5,58.1,4
+BK-2023-178,North,Jammu & Kashmir,Jun,Spiritual & Pilgrimage,26-35,6,4,165.9,4
+BK-2023-179,West,Goa,Mar,Spiritual & Pilgrimage,18-25,1,5,32.7,4
+BK-2023-180,East,Odisha,Sep,Leisure & Sightseeing,26-35,2,1,13.9,2
+BK-2023-181,North,Rajasthan,Mar,Business & MICE,26-35,4,5,133.0,4
+BK-2023-182,West,Goa,Mar,Business & MICE,50+,2,5,56.8,4
+BK-2023-183,North,Rajasthan,Mar,Spiritual & Pilgrimage,26-35,3,2,31.8,4
+BK-2023-184,South,Tamil Nadu,Oct,Leisure & Sightseeing,36-50,2,6,63.6,4
+BK-2023-185,North,Jammu & Kashmir,Jul,Leisure & Sightseeing,26-35,6,6,167.0,5
+BK-2023-186,South,Andhra Pradesh,Apr,Adventure & Wildlife,26-35,2,3,22.5,3
+BK-2023-187,West,Goa,Nov,Spiritual & Pilgrimage,18-25,2,6,52.6,4
+BK-2023-188,East,West Bengal,Oct,Business & MICE,26-35,2,4,49.9,4
+BK-2023-189,South,Andhra Pradesh,Jun,Leisure & Sightseeing,18-25,2,4,54.2,2
+BK-2023-190,South,Karnataka,Mar,Leisure & Sightseeing,50+,2,3,31.7,2
+BK-2023-191,West,Goa,Apr,Adventure & Wildlife,50+,1,5,32.7,4
+BK-2023-192,West,Gujarat,Feb,Leisure & Sightseeing,26-35,1,4,15.9,3
+BK-2023-193,North,Jammu & Kashmir,Nov,Spiritual & Pilgrimage,18-25,2,4,34.6,5
+BK-2023-194,North,Jammu & Kashmir,Jan,Spiritual & Pilgrimage,50+,3,6,94.3,4
+BK-2023-195,South,Andhra Pradesh,Sep,Spiritual & Pilgrimage,18-25,4,4,108.7,5
+BK-2023-196,South,Kerala,Oct,Leisure & Sightseeing,36-50,6,6,132.1,5
+BK-2023-197,West,Maharashtra,Oct,Adventure & Wildlife,36-50,3,5,73.7,4
+BK-2023-198,South,Tamil Nadu,Mar,Spiritual & Pilgrimage,36-50,4,4,80.4,5
+BK-2023-199,South,Andhra Pradesh,Jun,Business & MICE,26-35,3,5,72.5,4
+BK-2023-200,North,Rajasthan,Jan,Business & MICE,26-35,1,6,33.3,3
+BK-2023-201,East,Assam,Nov,Spiritual & Pilgrimage,26-35,2,1,10.3,4
+BK-2023-202,South,Karnataka,Jun,Spiritual & Pilgrimage,36-50,2,4,51.0,4
+BK-2023-203,South,Kerala,Oct,Spiritual & Pilgrimage,26-35,2,3,24.5,4
+BK-2023-204,South,Kerala,Apr,Spiritual & Pilgrimage,50+,2,5,55.3,2
+BK-2023-205,East,Assam,Feb,Leisure & Sightseeing,50+,4,2,52.1,5
+BK-2023-206,South,Karnataka,Sep,Spiritual & Pilgrimage,18-25,5,4,99.7,2
+BK-2023-207,South,Tamil Nadu,Jan,Leisure & Sightseeing,26-35,1,7,43.9,4
+BK-2023-208,South,Andhra Pradesh,Nov,Leisure & Sightseeing,50+,4,4,87.2,3
+BK-2023-209,North,Uttarakhand,Feb,Spiritual & Pilgrimage,36-50,3,5,60.4,4
+BK-2023-210,South,Kerala,Jan,Spiritual & Pilgrimage,36-50,2,6,46.0,1
+BK-2023-211,North,Himachal Pradesh,Jul,Business & MICE,26-35,2,4,55.7,3
+BK-2023-212,South,Kerala,Feb,Leisure & Sightseeing,26-35,4,8,189.6,5
+BK-2023-213,East,West Bengal,Mar,Business & MICE,26-35,5,3,86.4,4
+BK-2023-214,West,Maharashtra,Sep,Leisure & Sightseeing,26-35,3,5,75.7,5
+BK-2023-215,East,West Bengal,May,Leisure & Sightseeing,26-35,2,6,51.7,4
+BK-2023-216,South,Tamil Nadu,Jun,Leisure & Sightseeing,26-35,2,5,69.8,4
+BK-2023-217,North,Uttarakhand,Sep,Business & MICE,18-25,6,6,147.5,4
+BK-2023-218,East,Assam,Oct,Spiritual & Pilgrimage,18-25,2,4,55.5,4
+BK-2023-219,East,Assam,Jul,Leisure & Sightseeing,18-25,6,3,116.0,4
+BK-2023-220,South,Tamil Nadu,Jun,Leisure & Sightseeing,36-50,1,5,32.0,5
+BK-2023-221,North,Jammu & Kashmir,Apr,Leisure & Sightseeing,26-35,2,3,29.3,4
+BK-2023-222,North,Uttarakhand,Feb,Business & MICE,50+,2,5,69.7,5
+BK-2023-223,West,Goa,Jan,Leisure & Sightseeing,36-50,2,6,54.8,2
+BK-2023-224,South,Kerala,Mar,Leisure & Sightseeing,36-50,2,6,83.0,4
+BK-2023-225,West,Maharashtra,Feb,Leisure & Sightseeing,36-50,5,7,216.2,3
+BK-2023-226,North,Himachal Pradesh,Mar,Leisure & Sightseeing,18-25,2,4,29.9,1
+BK-2023-227,West,Maharashtra,Apr,Leisure & Sightseeing,36-50,1,5,32.8,3
+BK-2023-228,South,Tamil Nadu,Dec,Business & MICE,36-50,2,4,29.7,5
+BK-2023-229,West,Goa,Oct,Leisure & Sightseeing,50+,1,4,15.7,4
+BK-2023-230,North,Himachal Pradesh,Jul,Spiritual & Pilgrimage,18-25,2,4,55.9,5
+BK-2023-231,South,Karnataka,Apr,Leisure & Sightseeing,36-50,4,5,98.3,4
+BK-2023-232,North,Himachal Pradesh,Jul,Business & MICE,26-35,2,5,48.5,5
+BK-2023-233,South,Karnataka,Feb,Leisure & Sightseeing,26-35,4,6,99.9,4
+BK-2023-234,East,Odisha,May,Spiritual & Pilgrimage,26-35,2,4,29.8,2
+BK-2023-235,North,Rajasthan,Mar,Leisure & Sightseeing,26-35,2,3,23.7,5
+BK-2023-236,East,West Bengal,Feb,Leisure & Sightseeing,26-35,2,3,30.6,5
+BK-2023-237,East,Odisha,Jan,Adventure & Wildlife,36-50,2,2,17.6,5
+BK-2023-238,West,Goa,Sep,Leisure & Sightseeing,26-35,3,7,139.3,4
+BK-2023-239,North,Rajasthan,Jul,Business & MICE,18-25,4,6,87.5,2
+BK-2023-240,West,Gujarat,Jan,Leisure & Sightseeing,18-25,1,3,20.5,4
+BK-2023-241,West,Goa,Apr,Leisure & Sightseeing,36-50,3,4,46.1,4
+BK-2023-242,South,Andhra Pradesh,Nov,Leisure & Sightseeing,18-25,6,3,81.6,5
+BK-2023-243,West,Maharashtra,Oct,Leisure & Sightseeing,26-35,1,6,34.5,4
+BK-2023-244,East,Assam,Feb,Leisure & Sightseeing,18-25,2,4,31.2,4
+BK-2023-245,East,West Bengal,Feb,Leisure & Sightseeing,26-35,5,3,75.2,4
+BK-2023-246,West,Maharashtra,Feb,Adventure & Wildlife,26-35,1,2,8.4,5
+BK-2023-247,South,Andhra Pradesh,May,Leisure & Sightseeing,36-50,5,5,127.8,5
+BK-2023-248,South,Andhra Pradesh,Jul,Leisure & Sightseeing,18-25,2,3,36.8,3
+BK-2023-249,East,West Bengal,Feb,Leisure & Sightseeing,36-50,1,4,16.1,4
+BK-2023-250,South,Tamil Nadu,Dec,Spiritual & Pilgrimage,36-50,3,5,58.1,3
+BK-2023-251,East,Assam,Jul,Business & MICE,36-50,2,3,38.0,4
+BK-2023-252,North,Himachal Pradesh,Jan,Leisure & Sightseeing,18-25,5,3,87.0,4
+BK-2023-253,South,Kerala,Jul,Business & MICE,36-50,2,7,90.6,5
+BK-2023-254,East,West Bengal,Jan,Leisure & Sightseeing,36-50,4,7,164.5,5
+BK-2023-255,South,Karnataka,Jun,Adventure & Wildlife,50+,2,6,79.2,4
+BK-2023-256,South,Kerala,Jun,Leisure & Sightseeing,36-50,1,5,28.3,4
+BK-2023-257,West,Maharashtra,Apr,Leisure & Sightseeing,36-50,2,3,25.7,4
+BK-2023-258,South,Andhra Pradesh,Sep,Spiritual & Pilgrimage,36-50,2,4,51.1,4
+BK-2023-259,East,Assam,Mar,Leisure & Sightseeing,26-35,4,4,85.0,4
+BK-2023-260,North,Uttarakhand,Jul,Spiritual & Pilgrimage,26-35,2,5,37.2,5
+BK-2023-261,West,Gujarat,Oct,Adventure & Wildlife,26-35,2,4,31.3,4
+BK-2023-262,East,Assam,Dec,Spiritual & Pilgrimage,50+,2,4,43.8,5
+BK-2023-263,North,Himachal Pradesh,Dec,Leisure & Sightseeing,36-50,2,2,27.2,3
+BK-2023-264,East,Assam,Nov,Adventure & Wildlife,36-50,2,3,37.9,4
+BK-2023-265,South,Kerala,Apr,Leisure & Sightseeing,18-25,4,2,48.4,5
+BK-2023-266,South,Tamil Nadu,Oct,Spiritual & Pilgrimage,36-50,6,4,89.8,2
+BK-2023-267,East,Assam,Jun,Leisure & Sightseeing,26-35,5,2,61.6,4
+BK-2023-268,East,Odisha,Jun,Leisure & Sightseeing,26-35,1,2,7.4,5
+BK-2023-269,West,Maharashtra,May,Business & MICE,26-35,2,4,43.7,5
+BK-2023-270,West,Goa,Nov,Leisure & Sightseeing,26-35,4,5,138.7,3
+BK-2023-271,North,Himachal Pradesh,Jul,Leisure & Sightseeing,26-35,2,4,37.8,3
+BK-2023-272,North,Jammu & Kashmir,May,Leisure & Sightseeing,26-35,5,5,136.6,4
+BK-2023-273,East,Odisha,Feb,Leisure & Sightseeing,26-35,4,6,103.0,5
+BK-2023-274,West,Goa,May,Leisure & Sightseeing,36-50,2,6,46.1,5
+BK-2023-275,North,Himachal Pradesh,Jul,Business & MICE,18-25,2,4,29.5,5
+BK-2023-276,South,Karnataka,May,Leisure & Sightseeing,26-35,4,6,127.6,3
+BK-2023-277,South,Kerala,Jun,Leisure & Sightseeing,26-35,5,7,190.9,4
+BK-2023-278,South,Andhra Pradesh,Mar,Adventure & Wildlife,26-35,2,4,31.0,4
+BK-2023-279,West,Maharashtra,Dec,Leisure & Sightseeing,36-50,6,4,108.1,5
+BK-2023-280,North,Uttarakhand,May,Business & MICE,36-50,2,2,26.8,4
+BK-2023-281,West,Goa,Apr,Business & MICE,18-25,3,6,73.6,4
+BK-2023-282,East,West Bengal,Jan,Leisure & Sightseeing,26-35,4,4,101.9,4
+BK-2023-283,East,Assam,Jun,Adventure & Wildlife,36-50,1,2,13.9,4
+BK-2023-284,South,Kerala,May,Spiritual & Pilgrimage,26-35,6,6,249.5,4
+BK-2023-285,West,Gujarat,May,Business & MICE,26-35,4,2,52.0,5
+BK-2023-286,North,Jammu & Kashmir,Jun,Spiritual & Pilgrimage,26-35,2,6,76.5,4
+BK-2023-287,South,Kerala,Sep,Leisure & Sightseeing,36-50,2,6,76.7,3
+BK-2023-288,South,Kerala,Mar,Leisure & Sightseeing,26-35,2,4,49.0,4
+BK-2023-289,South,Tamil Nadu,Jan,Spiritual & Pilgrimage,26-35,6,3,105.6,4
+BK-2023-290,South,Andhra Pradesh,Sep,Leisure & Sightseeing,18-25,5,4,85.9,5
+BK-2023-291,South,Karnataka,Mar,Spiritual & Pilgrimage,26-35,2,5,67.8,5
+BK-2023-292,South,Karnataka,Oct,Spiritual & Pilgrimage,36-50,2,2,26.7,4
+BK-2023-293,South,Karnataka,Dec,Leisure & Sightseeing,26-35,2,4,38.7,5
+BK-2023-294,East,Assam,Dec,Leisure & Sightseeing,18-25,4,4,107.4,3
+BK-2023-295,West,Maharashtra,Mar,Adventure & Wildlife,36-50,3,5,85.5,4
+BK-2023-296,North,Himachal Pradesh,Apr,Leisure & Sightseeing,36-50,2,6,46.1,3
+BK-2023-297,North,Rajasthan,Sep,Leisure & Sightseeing,36-50,1,5,28.0,2
+BK-2023-298,East,West Bengal,Sep,Adventure & Wildlife,26-35,2,3,41.8,4
+BK-2023-299,East,Odisha,Jan,Leisure & Sightseeing,26-35,2,3,34.8,3
+BK-2023-300,South,Kerala,Mar,Leisure & Sightseeing,36-50,2,7,50.6,5
